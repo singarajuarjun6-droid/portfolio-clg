@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arjun | Portfolio</title>
+  <meta name="description" content="Arjun • 2nd year CSE student • Interested in creating websites">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+  <header class="topbar">
+    <div class="brand">arjun.dev</div>
+    <nav class="nav">
+      <a href="#about">about</a>
+      <a href="#skills">skills</a>
+      <a href="#projects">projects</a>
+      <a href="#contact">contact</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">/* */</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="window">
+        <div class="window__title">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="title">terminal — arjun@dev</span>
+        </div>
+        <div class="window__body terminal" aria-live="polite">
+          <div class="line"><span class="prompt">arjun@dev</span>:<span class="path">~</span>$ <span id="typewriter"></span><span class="cursor" aria-hidden="true">▍</span></div>
+          <div class="hint">press <kbd>g</kbd> <kbd>h</kbd> <kbd>p</kbd> <kbd>c</kbd> to navigate</div>
+        </div>
+      </div>
+      <p class="tagline">2nd year CSE student building modern, fast websites.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">view projects</a>
+        <a class="btn" href="#contact">contact me</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2><span class="hash">#</span> about</h2>
+      <div class="card">
+        <p>I'm Arjun, a 2nd year CSE student interested in creating websites. I enjoy crafting clean UIs, sharp interactions, and performant frontends that feel like tools developers love to use.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2><span class="hash">#</span> skills</h2>
+      <div class="grid skills">
+        <div class="chip">HTML</div>
+        <div class="chip">CSS</div>
+        <div class="chip">JavaScript</div>
+        <div class="chip">Responsive Design</div>
+        <div class="chip">Git</div>
+        <div class="chip">TailwindCSS</div>
+        <div class="chip">React (basics)</div>
+        <div class="chip">UI/UX</div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2><span class="hash">#</span> projects</h2>
+      <div class="grid projects">
+        <article class="project">
+          <div class="project__head">
+            <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <span class="project__lang">.html .css .js</span>
+          </div>
+          <div class="project__body">
+            <h3>Codefolio</h3>
+            <p>A code-inspired personal website layout with terminal and editor vibes. Built responsive-first.</p>
+            <div class="project__links">
+              <a class="link" href="#" aria-disabled="true">live</a>
+              <a class="link" href="#" aria-disabled="true">source</a>
+            </div>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project__head">
+            <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <span class="project__lang">.react</span>
+          </div>
+          <div class="project__body">
+            <h3>Mini UI Components</h3>
+            <p>A small set of reusable components styled like an editor, focusing on accessibility and keyboard UX.</p>
+            <div class="project__links">
+              <a class="link" href="#" aria-disabled="true">live</a>
+              <a class="link" href="#" aria-disabled="true">source</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2><span class="hash">#</span> contact</h2>
+      <div class="card contact">
+        <p>Want to build something or just say hi?</p>
+        <div class="contact__row">
+          <a class="btn primary" href="mailto:arjun@example.com">email</a>
+          <button id="copyEmail" class="btn" data-email="arjun@example.com">copy email</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Arjun</span>
+    <span class="sep">•</span>
+    <span>crafted with <span class="heart">❤</span> and coffee</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
